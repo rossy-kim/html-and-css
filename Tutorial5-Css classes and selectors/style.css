@@ -1,0 +1,26 @@
+ p.error{
+    color: red;
+}
+p.success{
+    color:green
+}
+p.success.feedback{
+    border:1px dashed green;
+}
+div#content{ 
+    background-color: #ebebeb;
+    padding:20px; }
+
+
+a[href*="thenetninja"]{
+background-color:#3dd13d;
+color:white;
+font-weight: bold;
+text-transform: uppercase;
+}
+
+a[href$=".com"]{
+    color:white;
+    background:red;
+    border: 2px solid blue;
+}
